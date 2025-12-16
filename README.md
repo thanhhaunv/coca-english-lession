@@ -1,5 +1,6 @@
-Là một giáo viên tiếng Anh bạn sẽ làm gì khi con bạn học lớp 2 bị cô giáo nhận xét như thế này?
-Nhận xét bài kiểm tra – Nguyễn Hoà
+
+Nhận xét bài kiểm tra – Nguyễn Hoàng
+```
  • Part 1 (Rhyming words): Con còn nhầm yêu cầu vần, chọn từ đúng nghĩa nhưng không cùng vần (ví dụ frog – road, bee – pillow).
 → Cần luyện kỹ khái niệm rhyming words (từ có âm cuối giống nhau), nghe – đọc theo cặp từ.
  • Part 2 (Vocabulary & matching): Làm khá tốt, hiểu nghĩa từ và nối tranh đúng. Một số từ viết còn sai chính tả.
@@ -18,3 +19,4 @@ Nhận xét bài kiểm tra – Nguyễn Hoà
 → Cần luyện kỹ năng gạch từ khóa trong đoạn đọc trước khi chọn đáp án.
 Hướng hỗ trợ:
 Giáo viên sẽ ôn lại mẫu câu hỏi – trả lời cơ bản, luyện vần và từ loại theo dạng bài thi. Phụ huynh nên cho con đọc to câu mẫu ngắn mỗi ngày và làm lại bài sai theo hướng dẫn.
+```
